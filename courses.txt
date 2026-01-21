@@ -1,0 +1,3 @@
+python,rana,CS,ranona,100.0
+java,ahmed,AI
+pl2,ahmed,IT,ranonaa,99.0

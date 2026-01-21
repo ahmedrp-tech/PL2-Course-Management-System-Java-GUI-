@@ -1,0 +1,5 @@
+ranona,qwert12345,rrr@rr,Student,CS
+ahmmed,123456qw,aa@es,Admin,admin
+rana,12345678q,ss@rr,Instructor,instructor
+ahmed,1234567q,aa@ww,Instructor,None
+ranonaa,qwerty12345,ss@rrr,Student,IT
