@@ -146,7 +146,7 @@ Users can log out anytime
 This project is for educational purposes only under the PL2 course.
 
 ✍️ Author
-Name: Ahmed Sameh (or your GitHub username)
+Name: Ahmed Sameh
 
 Course: PL2 – Programming Language 2
 
