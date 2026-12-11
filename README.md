@@ -7,7 +7,7 @@ A desktop course management system in Java, written for the PL2 (Programming Lan
 - **Login** with a username and password, then routing by account type.
 - **Student panel:** view available courses, enrol, see enrolled courses and grades, submit a course survey.
 - **Instructor panel:** see the courses they teach, view enrolled students and their grades.
-- **Admin panel:** add users, add and remove courses, assign instructors, inspect all data.
+- **Admin panel:** add, edit and delete users (role and branch included), and add or delete courses, choosing the instructor and branch for each.
 - **Surveys:** students submit a short comment per course, stored with the student name.
 - **Persistence:** `users.txt`, `courses.txt` and `surveys.txt` in the project folder, read at startup and rewritten on change. The format is comma-separated, one record per line.
 - Error dialogs are shown in Arabic, which matches the course language.
