@@ -34,7 +34,7 @@ javac *.java
 java CoursesManagementSystem
 ```
 
-Compiled `.class` files are committed in the repository; delete them and recompile if your JDK differs.
+`javac` writes the class files next to the sources; they are ignored by git, so a fresh clone compiles cleanly.
 
 Demo accounts are in `users.txt`, for example `ahmmed` (admin), `rana` (instructor) and `ranona` (student).
 
@@ -44,7 +44,6 @@ Demo accounts are in `users.txt`, for example `ahmmed` (admin), `rana` (instruct
 | --- | --- |
 | `*.java` | Source: the classes above |
 | `users.txt`, `courses.txt`, `surveys.txt` | Persisted data |
-| `*.class` | Compiled output, committed with the original submission |
 
 ## Limits
 
